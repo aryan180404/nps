@@ -1,0 +1,346 @@
+{
+ "nps": {
+  "Blinkit": {
+   "n": 150,
+   "pro": 43.333333333333336,
+   "pas": 40.0,
+   "det": 16.666666666666664,
+   "nps": 26.66666666666667,
+   "det_n": 25,
+   "moe": 11.638383494728568
+  },
+  "Zepto": {
+   "n": 150,
+   "pro": 44.666666666666664,
+   "pas": 34.66666666666667,
+   "det": 20.666666666666668,
+   "nps": 24.0,
+   "det_n": 31,
+   "moe": 12.351974668943514
+  },
+  "Swiggy Instamart": {
+   "n": 150,
+   "pro": 35.333333333333336,
+   "pas": 42.66666666666667,
+   "det": 22.0,
+   "nps": 13.333333333333334,
+   "det_n": 33,
+   "moe": 11.928180141223617
+  },
+  "Flipkart Minutes": {
+   "n": 150,
+   "pro": 36.0,
+   "pas": 31.333333333333336,
+   "det": 32.666666666666664,
+   "nps": 3.3333333333333326,
+   "det_n": 49,
+   "moe": 13.250484826909096
+  }
+ },
+ "nps_all": 16.833333333333332,
+ "segments": [
+  {
+   "dim": "Order frequency",
+   "spread": 52.26145038167939,
+   "hi": "Heavy (13+/month)",
+   "hi_v": 43.51145038167939,
+   "lo": "Light (1-4/month)",
+   "lo_v": -8.75
+  },
+  {
+   "dim": "Occupation",
+   "spread": 27.22113502935421,
+   "hi": "Homemaker",
+   "hi_v": 31.506849315068493,
+   "lo": "Freelance/Gig worker",
+   "lo_v": 4.285714285714286
+  },
+  {
+   "dim": "Income",
+   "spread": 24.244833068362478,
+   "hi": "Above 2L",
+   "hi_v": 32.35294117647059,
+   "lo": "50k-1L",
+   "lo_v": 8.108108108108109
+  },
+  {
+   "dim": "Age",
+   "spread": 10.109243221826002,
+   "hi": "18-24",
+   "hi_v": 21.367521367521366,
+   "lo": "35-44",
+   "lo_v": 11.258278145695364
+  },
+  {
+   "dim": "Gender",
+   "spread": 7.988564978405968,
+   "hi": "Man",
+   "hi_v": 20.141342756183747,
+   "lo": "Woman",
+   "lo_v": 12.152777777777779
+  },
+  {
+   "dim": "Price sensitivity",
+   "spread": 7.264627360159542,
+   "hi": "Medium",
+   "hi_v": 20.54263565891473,
+   "lo": "High",
+   "lo_v": 13.278008298755188
+  },
+  {
+   "dim": "Time on app",
+   "spread": 5.784732100521575,
+   "hi": "3+ years",
+   "hi_v": 19.81981981981982,
+   "lo": "Under 1 year",
+   "lo_v": 14.035087719298245
+  },
+  {
+   "dim": "City tier",
+   "spread": 2.480623921863991,
+   "hi": "Tier 2",
+   "hi_v": 18.9873417721519,
+   "lo": "Tier 1",
+   "lo_v": 16.50671785028791
+  }
+ ],
+ "usage": [
+  {
+   "usage_band": "Heavy (13+/month)",
+   "size": 131,
+   "mean": 43.5
+  },
+  {
+   "usage_band": "Light (1-4/month)",
+   "size": 160,
+   "mean": -8.8
+  },
+  {
+   "usage_band": "Regular (5-12/month)",
+   "size": 309,
+   "mean": 18.8
+  }
+ ],
+ "comp": {
+  "Delivery": {
+   "Detractor": 46,
+   "Passive": 47,
+   "Promoter": 0
+  },
+  "Product Availability": {
+   "Detractor": 37,
+   "Passive": 65,
+   "Promoter": 0
+  },
+  "Product Quality": {
+   "Detractor": 27,
+   "Passive": 52,
+   "Promoter": 0
+  },
+  "Pricing and Fees": {
+   "Detractor": 37,
+   "Passive": 67,
+   "Promoter": 0
+  },
+  "App Experience": {
+   "Detractor": 31,
+   "Passive": 47,
+   "Promoter": 0
+  },
+  "Order Accuracy": {
+   "Detractor": 50,
+   "Passive": 52,
+   "Promoter": 0
+  },
+  "Customer Support": {
+   "Detractor": 42,
+   "Passive": 64,
+   "Promoter": 0
+  }
+ },
+ "praise": {
+  "Delivery": 91,
+  "Product Availability": 76,
+  "Product Quality": 83,
+  "Pricing and Fees": 68,
+  "App Experience": 77,
+  "Order Accuracy": 66,
+  "Customer Support": 75
+ },
+ "gap": {
+  "Delivery": 1.3684130737978286,
+  "Order Accuracy": 1.219210478442787,
+  "Customer Support": 1.1177612030804682,
+  "Product Availability": 1.026408343945182,
+  "Product Quality": 1.025377478624704,
+  "App Experience": 0.9631314050087929,
+  "Pricing and Fees": 0.9028257837608389
+ },
+ "median": 1.026408343945182,
+ "label": {
+  "Blinkit": {
+   "Delivery": "PROTECT",
+   "Product Availability": "PROTECT",
+   "Product Quality": "Fix later",
+   "Pricing and Fees": "Fix later",
+   "App Experience": "Fix later",
+   "Order Accuracy": "PROTECT",
+   "Customer Support": "PROTECT"
+  },
+  "Zepto": {
+   "Delivery": "PROTECT",
+   "Product Availability": "PROTECT",
+   "Product Quality": "Maintain",
+   "Pricing and Fees": "Fix later",
+   "App Experience": "Fix later",
+   "Order Accuracy": "PROTECT",
+   "Customer Support": "FIX FIRST"
+  },
+  "Swiggy Instamart": {
+   "Delivery": "PROTECT",
+   "Product Availability": "FIX FIRST",
+   "Product Quality": "Maintain",
+   "Pricing and Fees": "Maintain",
+   "App Experience": "Maintain",
+   "Order Accuracy": "PROTECT",
+   "Customer Support": "PROTECT"
+  },
+  "Flipkart Minutes": {
+   "Delivery": "FIX FIRST",
+   "Product Availability": "PROTECT",
+   "Product Quality": "Fix later",
+   "Pricing and Fees": "Maintain",
+   "App Experience": "Maintain",
+   "Order Accuracy": "FIX FIRST",
+   "Customer Support": "PROTECT"
+  }
+ },
+ "whatif": {
+  "Blinkit": {
+   "fix": [],
+   "detractors": 0,
+   "uplift": 0.0,
+   "new": 26.66666666666667
+  },
+  "Zepto": {
+   "fix": [
+    "Customer Support"
+   ],
+   "detractors": 19,
+   "uplift": 12.666666666666668,
+   "new": 36.66666666666667
+  },
+  "Swiggy Instamart": {
+   "fix": [
+    "Product Availability"
+   ],
+   "detractors": 18,
+   "uplift": 12.0,
+   "new": 25.333333333333336
+  },
+  "Flipkart Minutes": {
+   "fix": [
+    "Delivery",
+    "Order Accuracy"
+   ],
+   "detractors": 39,
+   "uplift": 26.0,
+   "new": 29.333333333333332
+  }
+ },
+ "avg": {
+  "Blinkit": {
+   "Delivery": 3.91,
+   "Product Availability": 4.27,
+   "Product Quality": 3.85,
+   "Pricing and Fees": 3.03,
+   "App Experience": 3.77,
+   "Order Accuracy": 3.82,
+   "Customer Support": 3.84
+  },
+  "Zepto": {
+   "Delivery": 4.28,
+   "Product Availability": 3.9,
+   "Product Quality": 3.92,
+   "Pricing and Fees": 3.65,
+   "App Experience": 3.77,
+   "Order Accuracy": 3.81,
+   "Customer Support": 3.25
+  },
+  "Swiggy Instamart": {
+   "Delivery": 3.83,
+   "Product Availability": 3.21,
+   "Product Quality": 3.93,
+   "Pricing and Fees": 4.11,
+   "App Experience": 3.9,
+   "Order Accuracy": 3.83,
+   "Customer Support": 3.81
+  },
+  "Flipkart Minutes": {
+   "Delivery": 3.06,
+   "Product Availability": 3.85,
+   "Product Quality": 3.78,
+   "Pricing and Fees": 4.01,
+   "App Experience": 3.86,
+   "Order Accuracy": 3.27,
+   "Customer Support": 3.87
+  }
+ },
+ "allavg": {
+  "Delivery": 3.77,
+  "Product Availability": 3.81,
+  "Product Quality": 3.87,
+  "Pricing and Fees": 3.7,
+  "App Experience": 3.82,
+  "Order Accuracy": 3.68,
+  "Customer Support": 3.69
+ },
+ "comp_p": {
+  "Blinkit": {
+   "Delivery": 20,
+   "Product Availability": 9,
+   "Product Quality": 20,
+   "Pricing and Fees": 56,
+   "App Experience": 16,
+   "Order Accuracy": 19,
+   "Customer Support": 17
+  },
+  "Zepto": {
+   "Delivery": 5,
+   "Product Availability": 16,
+   "Product Quality": 21,
+   "Pricing and Fees": 25,
+   "App Experience": 25,
+   "Order Accuracy": 15,
+   "Customer Support": 47
+  },
+  "Swiggy Instamart": {
+   "Delivery": 20,
+   "Product Availability": 53,
+   "Product Quality": 19,
+   "Pricing and Fees": 13,
+   "App Experience": 19,
+   "Order Accuracy": 25,
+   "Customer Support": 22
+  },
+  "Flipkart Minutes": {
+   "Delivery": 48,
+   "Product Availability": 24,
+   "Product Quality": 19,
+   "Pricing and Fees": 10,
+   "App Experience": 18,
+   "Order Accuracy": 43,
+   "Customer Support": 20
+  }
+ },
+ "det_total": 138,
+ "sentiment": {
+  "Negative": 346,
+  "Positive": 254
+ },
+ "dates": [
+  "2026-10-01",
+  "2026-12-03"
+ ],
+ "cities": 15
+}

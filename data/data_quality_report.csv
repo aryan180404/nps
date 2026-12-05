@@ -1,0 +1,23 @@
+﻿check,result,note
+Rows loaded,600,Survey Responses sheet
+Duplicate IDs removed,0,Same Respondent_ID twice; first kept
+Invalid NPS scores removed,0,Missing or outside 0-10
+Respondents after cleaning,600,"Zepto 150, Blinkit 150, Swiggy Instamart 150, Flipkart Minutes 150"
+NPS categories corrected,0,Recomputed from score: 9-10 / 7-8 / 0-6
+Category values standardised,0,"Case, spacing or dash style fixed"
+Unrecognised category values,0,Set to 'Unknown'
+Income bands rewritten,600,"Rupee sign and en-dash removed, e.g. 25k-50k"
+"Invalid numbers (age, orders, tenure, AOV)",0,Set to blank
+Invalid touchpoint ratings,0,Outside 1-5; set to blank
+Journey rows,4200,600 respondents x 7 touchpoints
+Journey rows matching source long sheet,4200,100%
+Blank comments,0,Filled with '[No comment given]'
+Comments with text changes,0,"Unicode, spacing, repeated punctuation, caps"
+Comments with 1+ complaint theme,350,
+Comments with 1+ praise theme,286,
+Comments with no theme,0,Read and code by hand
+Sentiment: Positive / Mixed / Negative,254 / 0 / 346,
+Promoters with Positive sentiment,100%,Sanity check
+Detractors with Negative sentiment,100%,Sanity check
+Complaint themes where that rating is 1-3,100%,664 of 664; comment agrees with rating
+Praise themes where that rating is 4-5,100%,536 of 536; comment agrees with rating
