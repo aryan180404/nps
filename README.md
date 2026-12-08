@@ -2,6 +2,8 @@
 
 Which 10-minute delivery app do customers love most, and why? A Net Promoter Score benchmark of **Blinkit, Zepto, Swiggy Instamart and Flipkart Minutes**, built end to end by Aryan Agarwal.
 
+> **Simulated survey.** All 600 responses are simulated (synthetic, adjusted with stated assumptions in `scripts/0_adjust_dataset.py`), not collected from real customers. The NPS scores below demonstrate the analysis method and say nothing about the real apps.
+
 **Live deck:** deploy `deck/` on Vercel · **Portfolio:** https://aryanagarwalsportfolio.vercel.app/
 
 | NPS | Blinkit | Zepto | Swiggy Instamart | Flipkart Minutes |
@@ -13,10 +15,10 @@ Which 10-minute delivery app do customers love most, and why? A Net Promoter Sco
 
 | Step | Tool | Output |
 |---|---|---|
-| 1. Survey | Questionnaire + Python | 600 simulated responses, 150 per app, 15 cities |
+| 1. Survey | Questionnaire + Python | Simulated survey: 600 simulated responses, 150 per app, 15 cities |
 | 2. Clean and classify | Python (pandas) | Cleaned data, comment themes and sentiment, quality report |
 | 3. Analyse | Excel | Pivot tables and charts across 11 sheets |
-| 4. Query | SQLite / SQL | 3 linked tables, 10 queries |
+| 4. Query | SQLite / SQL | 3 linked tables, 8 queries (see `sql/queries.sql`) |
 | 5. Visualise | Tableau | Interactive dashboard with filters |
 | 6. Report | Python + HTML | 10-page consulting-style PDF |
 
